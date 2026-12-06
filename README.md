@@ -2,6 +2,10 @@
 
 基于 **ESP32-C6-MINI-1-N4** 与 **CC1101 + 2SK3078A PA**（[Schematic_ESP32-C6_CC1101_2026-12-04.pdf](Schematic_ESP32-C6_CC1101_2026-12-04.pdf)）开发的 **ESP-IDF v5.5.4** 固件，提供网页控制台实时配置 CC1101 射频参数并进行无线收发。
 
+## 网页控制台界面
+
+![Web UI Console](docs/web_ui.png)
+
 ## 硬件引脚映射
 
 | 功能 | ESP32-C6 GPIO | 说明 |
